@@ -22,7 +22,7 @@ class GeminiQueryFormatter:
     instead of silently falling back to someone's exposed key.
     """
 
-    def __init__(self, api_key: str = None, model_name: str = "models/gemini-1.5-pro"):
+    def __init__(self, api_key: str = None, model_name: str = "models/gemini-2.5-flash"):
         key = api_key or GEMINI_API_KEY
         if not key:
             raise RuntimeError(

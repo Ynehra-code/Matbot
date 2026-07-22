@@ -40,7 +40,7 @@ def load_embedding_model(persist_dir: str = "Embed-all-Act/chroma_index"):
 
 
 # -------------------- Load Gemini Model --------------------
-def load_gemini_model(model_name: str = "models/gemini-1.5-pro", api_key: Optional[str] = None):
+def load_gemini_model(model_name: str = "gemini-2.5-flash", api_key: Optional[str] = None):
     """
     Configures and returns a Gemini generative model handle.
 

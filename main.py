@@ -171,7 +171,7 @@ def get_bot_response(user_input):
         return response, metaData
     except Exception as e:
         st.error(f"Error generating response: {str(e)}")
-        return f"I encountered an error: {str(e)}"
+        return f"I encountered an error: {str(e)}",{}
 
 # ------------- UI COMPONENTS ------------- 
 def render_sidebar():
